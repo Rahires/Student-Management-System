@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form </title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <center>
+        <hr>
+        <h1>Welcome To Student Form !...</h1>
+        <hr>
+        <form method="post">
+            {% csrf_token %}
+            <label for="Name">Student Name</label>
+            <br>
+            <br>
+            <input type="text" name="Name" id="Name" placeholder="Student Name" required>
+            <br>
+            <br>
+            <label for="Class">Student Class</label>
+            <br>
+            <br>
+            <input type="text" name="Class" id="Class" placeholder="Student Class" required>
+            <br>
+            <br>
+            <label for="Address">Student Address</label>
+            <br>
+            <br>
+            <input type="text" name="Address" id="Address" placeholder="Student Address" required>
+            <br>
+            <br>
+            <label for="Email">Student Email</label>
+            <br>
+            <br>
+            <input type="email" name="Email" id="Email" placeholder="Student Email" required>
+            <br>
+            <br>
+            <label for="Mob">Student Mobile No</label>
+            <br>
+            <br>
+            <input type="tel" name="Mob" id="Mob" placeholder="Student Mobile No" required>
+            <br>
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </center>
+</body>
+</html>

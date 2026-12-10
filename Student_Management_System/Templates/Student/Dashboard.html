@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard </title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <a href="{% url 'Logout' %}"><button>Log Out</button></a>
+    <center>
+        <hr>
+        <h1>Welcome To Student Dashboard !...</h1>
+        <hr>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Student Class</th>
+                    <th>Student Address</th>
+                    <th>Student Email</th>
+                    <th>Student Mobile No</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for Student in Students %}
+                <tr>
+                    <td>{{Student.Name}}</td>
+                    <td>{{Student.Class}}</td>
+                    <td>{{Student.Address}}</td>
+                    <td>{{Student.Email}}</td>
+                    <td>{{Student.Mob}}</td>
+                    <td>
+                        <a href="{% url 'Delete' Student.pk %}"><button>Delete</button></a>
+                        <a href="{% url 'Edit' Student.pk %}"><button>Edit</button></a>
+                    </td>
+                </tr>
+                {%endfor%}
+            </tbody>
+        </table>
+        <hr>
+        <a href="{% url 'Form' %}"><button>Add Student</button></a>
+        <hr>
+    </center>
+</body>
+</html>

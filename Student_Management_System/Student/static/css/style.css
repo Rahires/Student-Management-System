@@ -1,0 +1,16 @@
+h1{
+    background-color: cornflowerblue;
+    color: black;
+}
+button:hover{
+    background-color: aqua;
+    color: red;
+    transform: scale(0.3ms);
+    transition: 0.3ms;
+}
+table{
+    border-collapse: collapse;
+    text-align: center;
+    border: 1;
+    border-color: brown;
+}
